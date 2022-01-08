@@ -30,3 +30,25 @@ Click on the Executable file and the login screen will pop up: <br/>
 ![](https://github.com/Teklar223/Ex4-Pokemons/blob/master/Ex4/imgs/wiki/menu.png)
 
 * Enter a case between 0-15 to start the game.
+
+# Scores: 
+
+| Case | Moves | Grade |
+|:---: | :---: | :---: |
+|  0   |  292  |  125  |
+|  1   |  598  |  442  |
+|  2   |  290  |  229  |
+|  3   |  519  |  674  |
+|  4   |  283  |  279  |
+|  5   |  580  |  659  |
+|  6   |  289  |  79   |
+|  7   |  591  |  396  |
+|  8   |  272  |  110  |
+|  9   |  550  |  456  |
+|  10  |  270  |  159  |
+|  11  |  517  |  1436 |
+|  12  |  265  |  40   |
+|  13  |  538  |  236  |
+|  14  |  258  |  143  |
+|  15  |  533  |  239  |
+
