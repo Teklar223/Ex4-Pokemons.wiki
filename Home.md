@@ -17,9 +17,16 @@ The purpose of this assignment was to demonstrate the use of our previous assign
 in particular we chose to implement our game on this assignment : https://github.com/20shaked20/DirectedWeigthedGraph_2 <br/>
 You're probably wondering on how to 'beat' the game, There's no win-lose situation. <br/>
 The aim of this game is to collect as many pokemons as possible in a given time and reach the highest score possible.
-Pokemons are divided into two groups:
-(+) pokemons - are on a upper edge ( TBD ) <br/>
-(-) pokemons - are on a down edge ( TBD ) <br/>
+Pokemons are divided into two groups: <br/>
+(+) pokemons - are on a upper edge ( 17->18 ) <br/>
+(-) pokemons - are on a down edge ( 26->1 ) <br/>
 
+![](https://github.com/Teklar223/Ex4-Pokemons/blob/master/Ex4/imgs/wiki/ingame.png)
 
+# How to play?
+First, you'll need to download our latest release. <br/>
+Click on the Executable file and the login screen will pop up: <br/>
 
+![](https://github.com/Teklar223/Ex4-Pokemons/blob/master/Ex4/imgs/wiki/menu.png)
+
+* Enter a case between 0-15 to start the game.
